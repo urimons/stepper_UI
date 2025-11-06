@@ -1,0 +1,28 @@
+create and executable
+
+Auto-py-to-exe uses pyinstaller
+Auto-py-to-exe.json holds the data to produce the executable
+
+python 3.11
+PySide6
+pyqt6-tools
+pyserial (3.5)
+
+running designer
+qt6-tools designer
+
+pip install pyserial
+pip install PyYAML
+
+version 3.5 for pyserial
+
+structure for the log file
+{"date":"2023-11-29 10:59:47,123","script_name":"script1","position":70, "state":"left"}
+{"date":"2023-11-29 10:59:47,123","script_name":"script1","position":-1000, "state":"started"}
+
+Installation of executable on a new computer required
+1. installing miniconda
+2. installing python 3.11 - conda create --name stepper python=3.11
+3. installing PySide6 - pip install PySide6
+4. finding the path of Scripts folder in the conda environment and adding it to the path
+5. only then pyside6-uic works correctly when the program tries to load main.ui file
